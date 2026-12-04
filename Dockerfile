@@ -1,5 +1,5 @@
 ARG GO_VERSION=1.25-alpine3.21
-ARG FROM_IMAGE=alpine:3.24
+ARG FROM_IMAGE=alpine:3.25
 
 FROM golang:${GO_VERSION} AS builder
 
